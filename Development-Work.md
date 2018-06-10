@@ -1,5 +1,5 @@
 ## 新しいファイル（.cpp）を追加する場合
-Makefile.incのAPPL_CXXOBJSに`ソースファイル名.o`を追加
+Makefile.incのAPPL_CXXOBJSに`ソースファイル名.o \`を追加
 
 ## 新しいディレクトリを追加する場合
 * APPL_DIRに `$(mkfile_path)/ディレクトリ名 \`  を追加
