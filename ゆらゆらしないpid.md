@@ -1,0 +1,1 @@
+patterns.push_back(new RunPattern(LINE_TRACE, 20, COLOR, COLOR_RED, 0.7, 0.0, 0.03, 25, edge));
